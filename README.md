@@ -56,3 +56,7 @@ hacker rank account - https://www.hackerrank.com/profile/psaipranitha
 -solved problem statement and uploaded as practice.sql file
 --subqueries
 
+30/11/2026
+-practiced sql problems on leetcode
+-finished 2 labs in pluralsight
+-subqueries& window functions
