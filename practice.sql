@@ -25,3 +25,18 @@ left join employee e on d.department_id=e.department_id
 left join employee_project p on e.employee_id=p.employee_id
 group by d.department_id,d.department_name
 order by total_hours desc;
+
+
+--30/11/2026
+--write a sql query to display each departments name, total employee count, no of high salary employees , medium salary employees, low salary employees
+--and avg salary using case statements , aggregate functions, including departments with no employees and sorting by avg salary in descending order
+
+select d.department_name,count(e.employee_id) as total_employees,
+sum(case when e.salary>=80000 then 1 else 0 end) as high_salary,
+sum(case when e.salary>=50000 then 1 else 0 end )as meduim_salary,
+sum(case when e.salary<50000 then 1 else 0 end )as low_salary,
+avg(e.salary) as avg_salary
+from department d
+left join employee e on d.department_id=e.department_id
+group by d.department_id,d.department_name
+order by avg_salary desc;
