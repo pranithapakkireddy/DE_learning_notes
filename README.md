@@ -60,3 +60,20 @@ hacker rank account - https://www.hackerrank.com/profile/psaipranitha
 -practiced sql problems on leetcode
 -finished 2 labs in pluralsight
 -subqueries& window functions
+
+01/12/2026
+-finished 3 labs in pluralsight
+-ctes
+
+02/12/2026
+-solved leetcode problems
+
+03/12/2026
+-solved leetcode problems
+
+04/12/2026
+-transactions
+-concurrency
+-acid properties
+-indexing
+-solved leetcode problems
